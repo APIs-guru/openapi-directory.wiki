@@ -53,6 +53,10 @@ A property of the `info` object, `x-providerName` is used to identify the domain
 
 A property of the `info` object, `x-serviceName` is used to distinguish APIs which are served from the same domain. It may be the subdomain if the API uses one. It is added automatically by APIs.guru
 
+## x-preferred
+
+A property of the `info` object, `x-preferred` is a **Boolean** property which distinguishes between multiple versions of the same API.
+
 ## x-logo
 
 A property of the `info` object, the `x-logo` structure holds a URL to the API logo and an optional background colour in HTML hex notation.
