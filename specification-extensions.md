@@ -1,15 +1,80 @@
 # APIs.guru Specification (vendor) extensions
 
-## TODO
+The APIs.guru API collection defines and uses a number of OpenAPI specification extensions (known as vendor extensions in Swagger 2.0).
 
- service name x-serviceName
+## x-origin
 
- Link to page where you can read how to receive API key, 'x-getApiKey'
+A property of the `info` object, the `x-origin` structure is used to document the source and format of an API in the collection. It is used to round-trip the process of keeping the APIs updated.
 
- URL on logo, x-logo
+### Example structure
 
- Categories tags
+```yaml
+info:
+  x-origin:
+    format: swagger
+    url: 'https://raw.githubusercontent.com/Mermade/bbcparse/master/iblApi/swagger.json'
+    version: '2.0'
+```
 
- Link to original spec, x-origin(Format, FormatVersion, URL)
+Please note, currently, if you include an `x-origin` extension within your API definition it will be removed. From April 2017, this extension will change to an array of the structure above. APIs.guru will then append to this array if it exists, allowing an audit trail of the source(s) of an API definition.
 
- Provider name x-providerName
+### Valid values for format
+
+* swagger
+* api_blueprint
+* raml
+* google
+
+In your own `x-origin` entries you may alternatively use a `contentType` property instead of a `format` property.
+
+You may also specify the converter and version used.
+
+```json
+{
+  "url": "http://programmes.api.bbc.com/nitro/api",
+  "contentType": "application/json",
+  "converter": {
+    "url": "https://github.com/mermade/bbcparse",
+    "version": "1.2.0"
+  }
+}
+```
+
+## x-providerName
+
+A property of the `info` object, `x-providerName` is used to identify the domain of the API host. It is added automatically by APIs.guru
+
+## x-serviceName
+
+A property of the `info` object, `x-serviceName` is used to distinguish APIs which are served from the same domain. It may be the subdomain if the API uses one. It is added automatically by APIs.guru
+
+## x-logo
+
+A property of the `info` object, the `x-logo` structure holds a URL to the API logo and an optional background colour in HTML hex notation.
+
+```yaml
+info:
+  x-logo:
+    backgroundColor: '#FFFFFF'
+    url: 'http://static.bbci.co.uk/tviplayer/1.101.2/img/navigation/iplayer_pink.svg'
+```
+
+## x-apiClientRegistration
+
+A property of the `info` object, `x-apiClientRegistration` includes a URL-formatted property `url` containing the URL to the resource where developers can register to authenticate with the API.
+
+```json
+"info": {
+  "x-apiClientRegistration": {
+    "url": "https://developer.bbc.co.uk/user/register"
+  }
+}
+```
+
+## x-apisguru-categories
+
+A property of the `info` object, `x-apisguru-categories` is an array of valid values from the [list of APIs.guru categories](apis-guru-categories).
+
+## x-tags
+
+Also a property of the `info` object, `x-tags` is an array of free-form keywords/tags applicable to the API.
