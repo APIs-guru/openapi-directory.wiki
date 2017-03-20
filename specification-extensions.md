@@ -6,6 +6,7 @@ See also these vendors with their own extensions documented.
 
 * [Amazon AWS](http://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-swagger-extensions.html)
 * [Microsoft Azure](https://github.com/Azure/autorest/tree/master/docs/extensions)
+* [Rebilly Redoc](https://github.com/Rebilly/ReDoc/blob/master/docs/redoc-vendor-extensions.md)
 
 ## x-origin
 
