@@ -63,7 +63,7 @@ A property of the `info` object, `x-hasEquivalentPaths` indicates the source spe
 
 ## x-unofficialSpec
 
-A property of the `info` object, `x-unofficialSpec` indicates the definition is produced by a third-party, either manually, by scraping existing documentation or converting a proprietary/undocumented format.
+A property of the `info` object, `x-unofficialSpec` indicates the definition is produced by a third-party, either manually, by scraping existing documentation or converting a proprietary/undocumented format. **Boolean**
 
 ## x-logo
 
