@@ -2,6 +2,11 @@
 
 The APIs.guru API collection defines and uses a number of OpenAPI specification extensions (known as vendor extensions in Swagger 2.0).
 
+See also these vendors with their own extensions documented.
+
+* [Amazon AWS](http://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-swagger-extensions.html)
+* [Microsoft Azure](https://github.com/Azure/autorest/tree/master/docs/extensions)
+
 ## x-origin
 
 A property of the `info` object, the `x-origin` structure is used to document the source and format of an API in the collection. It is used to round-trip the process of keeping the APIs updated.
