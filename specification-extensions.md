@@ -56,11 +56,11 @@ A property of the `info` object, `x-serviceName` is used to distinguish APIs whi
 
 ## x-preferred
 
-A property of the `info` object, `x-preferred` is a **Boolean** property which distinguishes between multiple versions of the same API.
+A property of the `info` object, `x-preferred` is a **Boolean** property which distinguishes between multiple versions of the same API. Where the `x-providerName` and `x-serviceName` are the same, only one definition should be marked `x-preferred: true`. This helps users of the APIs.guru collection organise and display the APIs.
 
 ## x-hasEquivalentPaths
 
-A property of the `info` object, `x-hasEquivalentPaths` indicates the source specification has multiple paths which map to the same OpenAPI path. **Boolean**
+A property of the `info` object, `x-hasEquivalentPaths` indicates the source specification has multiple paths which map to the same OpenAPI path (possibly disambiguated with HTML **fragment identifiers**). **Boolean**
 
 ## x-unofficialSpec
 
