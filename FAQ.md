@@ -2,7 +2,7 @@
 
 #### Are these definitions officially supported by those companies?
 
-> Around 95% of the collection is officially produced by the API owners, either in OpenAPI (Swagger) format, or converted from another format (e.g. RAML, API Blueprint, WADL, IO Docs, Google API discovery format). Unofficial definitions are marked `x-unofficialSpec: true`. Support from API vendors may differ from vendor to vendor.
+> Around 95% of the collection is officially produced by the API owners, either in OpenAPI (Swagger) format, or converted from another format (e.g. RAML, API Blueprint, WADL, IO Docs, Google API discovery format). Unofficial/third-party definitions are marked `x-unofficialSpec: true`. Support from API vendors may differ from vendor to vendor.
 
 #### Do you have any plan to add Stripe, Facebook, Twitter or some other important APIs?
 
