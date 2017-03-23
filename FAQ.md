@@ -1,5 +1,9 @@
 # Frequently Asked Questions
 
+#### Are these definitions officially supported by those companies?
+
+Around 95% of the collection is officially produced by the API owners, either in OpenAPI (Swagger) format, or converted from another format (e.g. RAML, API Blueprint, WADL, IO Docs, Google API discovery format). Unofficial definitions are marked `x-unofficialSpec: true`. Support from API vendors may differ from vendor to vendor.
+
 #### Do you have any plan to add Stripe, Facebook, Twitter or some other important APIs?
 
 > Yes definitely. But in order to add API into the collection, we need to have a link to API specification in one of the popular formats (RAML, OpenAPI/Swagger, WADL, ...). If you can send me such URLs to API that you mentioned we will add it to the collection.
