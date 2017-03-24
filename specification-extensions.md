@@ -2,10 +2,11 @@
 
 The APIs.guru API collection defines and uses a number of OpenAPI specification extensions (known as vendor extensions in Swagger 2.0).
 
-See also these vendors with their own extensions documented.
+See also these vendors with their own extensions documented:
 
 * [Amazon AWS](http://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-swagger-extensions.html)
 * [Microsoft Azure](https://github.com/Azure/autorest/tree/master/docs/extensions)
+* [APIMatic](https://docs.apimatic.io/advanced/swagger-server-configuration-extensions/)
 * [Rebilly Redoc](https://github.com/Rebilly/ReDoc/blob/master/docs/redoc-vendor-extensions.md)
 
 ## x-origin
