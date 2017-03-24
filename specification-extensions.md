@@ -62,7 +62,7 @@ A property of the `info` object, `x-preferred` is a **Boolean** property which d
 
 ## x-hasEquivalentPaths
 
-A property of the root object, `x-hasEquivalentPaths` indicates the source specification has multiple paths which map to the same OpenAPI path (possibly disambiguated with HTML **fragment identifiers**). **Boolean**
+A property of the root object, `x-hasEquivalentPaths` indicates the source specification has multiple paths which map to the same OpenAPI path (possibly disambiguated with HTML **fragment identifiers** or differently named path parameters). **Boolean**
 
 ## x-unofficialSpec
 
