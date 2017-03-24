@@ -8,6 +8,7 @@ See also these vendors with their own extensions documented:
 * [Microsoft Azure](https://github.com/Azure/autorest/tree/master/docs/extensions)
 * [APIMatic](https://docs.apimatic.io/advanced/swagger-server-configuration-extensions/)
 * [Rebilly Redoc](https://github.com/Rebilly/ReDoc/blob/master/docs/redoc-vendor-extensions.md)
+* [swaggerplusplus](https://github.com/mermade/swaggerplusplus)
 
 ## x-origin
 
