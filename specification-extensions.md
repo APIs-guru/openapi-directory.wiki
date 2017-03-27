@@ -5,6 +5,7 @@ The APIs.guru API collection defines and uses a number of OpenAPI specification 
 See also these vendors with their own extensions documented:
 
 * [Amazon AWS](http://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-swagger-extensions.html)
+* [Apiary](https://help.apiary.io/api_101/swagger-extensions/)
 * [Apigee-127](https://github.com/apigee-127/a127-documentation/wiki/Swagger-specification-file#user-content-apigee-127-swagger-specification-reference)
 * [APIMatic](https://docs.apimatic.io/advanced/swagger-server-configuration-extensions/)
 * [Microsoft Azure](https://github.com/Azure/autorest/tree/master/docs/extensions)
