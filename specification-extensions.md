@@ -22,12 +22,12 @@ A property of the `info` object, the `x-origin` structure is used to document th
 ```yaml
 info:
   x-origin:
-    format: swagger
-    url: 'https://raw.githubusercontent.com/Mermade/bbcparse/master/iblApi/swagger.json'
-    version: '2.0'
+    - format: swagger
+      url: 'https://raw.githubusercontent.com/Mermade/bbcparse/master/iblApi/swagger.json'
+      version: '2.0'
 ```
 
-Please note, currently, if you include an `x-origin` extension within your API definition it will be removed. From April 2017, this extension will change to an array of the structure above. APIs.guru will then append to this array if it exists, allowing an audit trail of the source(s) of an API definition.
+Please note, if you include an `x-origin` extension within your API definition APIs.guru will then append to this array if it exists, allowing an audit trail of the source(s) of an API definition.
 
 ### Valid values for format
 
@@ -36,19 +36,21 @@ Please note, currently, if you include an `x-origin` extension within your API d
 * raml
 * google
 
-In your own `x-origin` entries you may alternatively use a `contentType` property instead of a `format` property.
+In your own `x-origin` entries you may alternatively use a `contentType` property instead of a `format` property. The `version` property is then optional.
 
 You may also specify the converter and version used.
 
 ```json
-{
-  "url": "http://programmes.api.bbc.com/nitro/api",
-  "contentType": "application/json",
-  "converter": {
-    "url": "https://github.com/mermade/bbcparse",
-    "version": "1.2.0"
+[
+  {
+    "url": "http://programmes.api.bbc.com/nitro/api",
+    "contentType": "application/json",
+    "converter": {
+      "url": "https://github.com/mermade/bbcparse",
+      "version": "1.2.0"
+    }
   }
-}
+]
 ```
 
 ## x-providerName
