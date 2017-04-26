@@ -12,3 +12,7 @@ The purpose of this project is to aggregate existing API specs. So, if you want 
 #### What about AWS?
 
 > The work to convert AWS definitions to OpenAPI 2 has [been done](https://github.com/mermade/openapi-definitions/tree/master/aws) but the next stage is to validate the conversions and test things like the security requirements have been modelled as well as possible. [Help](https://github.com/APIs-guru/openapi-directory/issues/104) would be appreciated by users of the various AWS APIs.
+
+#### How do I make my API discoverable?
+
+APIs.guru recommends use of the [Schema.Org WebAPI annotation](http://pending.schema.org/WebAPI) to link to your API definition. Other options exist, such as the [APIs.json](apisjson.org) format.
