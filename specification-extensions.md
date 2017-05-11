@@ -9,6 +9,7 @@ See also these vendors with their own extensions documented:
 * [Apigee-127](https://github.com/apigee-127/a127-documentation/wiki/Swagger-specification-file#user-content-apigee-127-swagger-specification-reference)
 * [APIMatic](https://docs.apimatic.io/advanced/swagger-server-configuration-extensions/)
 * [Microsoft Azure](https://github.com/Azure/autorest/tree/master/docs/extensions)
+* [Microsoft Flow](https://flow.microsoft.com/en-us/documentation/customapi-how-to-swagger/)
 * [Rebilly Redoc](https://github.com/Rebilly/ReDoc/blob/master/docs/redoc-vendor-extensions.md)
 * [swaggerplusplus](https://github.com/mermade/swaggerplusplus)
 * WaveMaker Studio (x-WM- extensions) - documentation pending
