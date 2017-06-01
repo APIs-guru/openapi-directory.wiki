@@ -1,5 +1,10 @@
 # Frequently Asked Questions
 
+#### How can I add an API to the collection?
+
+* Make sure the API adheres to the [submission guidelines](https://github.com/APIs-guru/openapi-directory#api-spec-acceptance-criteria)
+* Use the quick and easy [web form](https://apis.guru/add-api/)
+
 #### Are these definitions officially supported by those companies?
 
 > Around 95% of the collection is officially produced by the API owners, either in OpenAPI (Swagger) format, or converted from another format (e.g. RAML, API Blueprint, WADL, IO Docs, Google API discovery format). Unofficial/third-party definitions are marked `x-unofficialSpec: true`. Support from API vendors may differ from vendor to vendor.
