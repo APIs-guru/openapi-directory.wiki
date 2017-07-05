@@ -16,6 +16,7 @@ See also these vendors with their own extensions documented:
 * [TypeForm OpenAPI-micro-merge](https://github.com/Typeform/openapi-micro-merge#extensions)
 * WaveMaker Studio (x-WM- extensions) - documentation pending
 
+### One-off extensions
 
 * x-mojo-controller - http://thorsen.pm/perl/programming/2015/07/05/mojolicious-swagger2.html
 
