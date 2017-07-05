@@ -16,6 +16,8 @@ See also these vendors with their own extensions documented:
 * [TypeForm OpenAPI-micro-merge](https://github.com/Typeform/openapi-micro-merge#extensions)
 * WaveMaker Studio (x-WM- extensions) - documentation pending
 
+* x-mojo-controller - http://thorsen.pm/perl/programming/2015/07/05/mojolicious-swagger2.html
+
 ## x-origin
 
 A property of the `info` object, the `x-origin` structure is used to document the source and format of an API in the collection. It is used to round-trip the process of keeping the APIs updated.
