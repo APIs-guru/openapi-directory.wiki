@@ -1,9 +1,8 @@
 # Frequently Asked Questions
 
-#### How can I add an API to the collection?
+#### How can I add or amend an API in the collection?
 
-* Make sure the API adheres to the [submission guidelines](https://github.com/APIs-guru/openapi-directory#api-spec-acceptance-criteria)
-* Use the quick and easy [web form](https://apis.guru/add-api/)
+> Check out the [CONTRIBUTING guide](https://github.com/APIs-guru/openapi-directory/blob/master/CONTRIBUTING.md).
 
 #### Are these definitions officially supported by those companies?
 
