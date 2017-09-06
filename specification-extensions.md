@@ -86,7 +86,7 @@ A property of the `info` object, `x-unofficialSpec` indicates the definition is 
 
 ## x-logo
 
-A property of the `info` object, the `x-logo` structure holds a URL to the API logo and an optional background colour in HTML hex notation.
+A property of the `info` object, the `x-logo` structure holds an **absolute** URL to the API logo and an optional background colour in HTML hex notation.
 
 ```yaml
 info:
