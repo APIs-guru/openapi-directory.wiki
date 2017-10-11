@@ -20,6 +20,10 @@ See also these vendors with their own extensions documented:
 
 * x-mojo-controller - http://thorsen.pm/perl/programming/2015/07/05/mojolicious-swagger2.html
 
+# APIs.guru extensions
+
+See [here](https://mermade.github.io/shins/apisguru.html) for documentation generated from the official [SEMOASA](https://github.com/RepreZen/SEMOASA) document.
+
 ## x-origin
 
 A property of the `info` object, the `x-origin` structure is used to document the source and format of an API in the collection. It is used to round-trip the process of keeping the APIs updated.
