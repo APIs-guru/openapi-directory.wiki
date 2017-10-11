@@ -22,7 +22,7 @@ See also these vendors with their own extensions documented:
 
 # APIs.guru extensions
 
-See [here](https://mermade.github.io/shins/apisguru.html) for documentation generated from the official [SEMOASA](https://github.com/RepreZen/SEMOASA) document.
+See [here](https://mermade.github.io/shins/apisguru.html) for documentation generated from the official [SEMOASA](https://github.com/RepreZen/SEMOASA) standard [document](https://mermade.github.io/shins/source/apisguru.html.md).
 
 ## x-origin
 
