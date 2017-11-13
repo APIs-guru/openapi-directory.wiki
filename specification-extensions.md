@@ -20,6 +20,8 @@ See also these vendors with their own extensions documented:
 
 * x-mojo-controller - http://thorsen.pm/perl/programming/2015/07/05/mojolicious-swagger2.html
 
+----
+
 # APIs.guru extensions
 
 See [here](https://mermade.github.io/shins/apisguru.html) for documentation generated from the official [SEMOASA](https://github.com/RepreZen/SEMOASA) standard [document](https://mermade.github.io/shins/source/apisguru.html.md).
@@ -118,3 +120,7 @@ A property of the `info` object, `x-apisguru-categories` is an array of valid va
 ## x-tags
 
 Also a property of the `info` object, `x-tags` is an array of free-form keywords/tags applicable to the API.
+
+## x-twitter
+
+A property of the `contact` object, `x-twitter` is a string containing the API provider's Twitter account-name.
