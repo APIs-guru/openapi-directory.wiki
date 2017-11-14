@@ -1,0 +1,12 @@
+# OpenAPI 3.0 definitions
+
+## In the wild
+
+* https://api.brex.io/docs/
+* https://github.com/Bungie-net/api/blob/master/openapi.json
+* https://github.com/stripe/openapi/blob/master/openapi/spec3.yaml
+
+## Converted
+
+[Static conversions](https://github.com/APIs-guru/openapi-directory/tree/openapi3.0.0/APIs)
+
