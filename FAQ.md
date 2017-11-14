@@ -8,10 +8,14 @@
 
 > Around 95% of the collection is officially produced by the API owners, either in OpenAPI (Swagger) format, or converted from another format (e.g. RAML, API Blueprint, WADL, IO Docs, Google API discovery format). Unofficial/third-party definitions are marked `x-unofficialSpec: true`. Support from API vendors may differ from vendor to vendor.
 
-#### Do you have any plan to add Stripe, Facebook, Twitter or some other important APIs?
+#### Do you have any plan to add Facebook or some other important APIs?
 
 > Yes definitely. But in order to add API into the collection, we need to have a link to API specification in one of the popular formats (RAML, OpenAPI/Swagger, WADL, ...). If you can send me such URLs to API that you mentioned we will add it to the collection.
 The purpose of this project is to aggregate existing API specs. So, if you want to help you can write a [scraper](https://github.com/bobby-brennan/scrape-to-swagger) which converts official HTML docs into OpenAPI spec.
+
+#### What about Stripe and Twitter
+
+Both these APIs were added on 2017/11/14. The latter is an unofficial definition converted from an Apigee WADL definition, and we are actively looking for maintainers for it. See [here](https://github.com/APIs-guru/unofficial_openapi_specs/tree/master/twitter.com/1.1)
 
 #### What about AWS?
 
