@@ -5,6 +5,7 @@
 * https://api.brex.io/docs/
 * https://github.com/Bungie-net/api/blob/master/openapi.json
 * https://github.com/stripe/openapi/blob/master/openapi/spec3.yaml
+* https://developer.ebay.com/api-docs/master/buy/feed/openapi/3/buy_feed_v1_beta_oas3.json
 
 ## Converted
 
