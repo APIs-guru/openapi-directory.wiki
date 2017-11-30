@@ -8,6 +8,7 @@
 * https://developer.ebay.com/api-docs/master/buy/feed/openapi/3/buy_feed_v1_beta_oas3.json
 * https://ea.developer.nexmo.com/api/conversation.yml
 * https://github.com/flowable/flowable-engine/tree/master/docs/public-api#open-api-specification-v3
+* https://github.com/EITIorg/eiti/blob/EITIMS-24/docs/openapi/eiti.yaml
 
 ## Converted
 
