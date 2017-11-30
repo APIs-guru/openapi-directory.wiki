@@ -7,6 +7,7 @@
 * https://github.com/stripe/openapi/blob/master/openapi/spec3.yaml
 * https://developer.ebay.com/api-docs/master/buy/feed/openapi/3/buy_feed_v1_beta_oas3.json
 * https://ea.developer.nexmo.com/api/conversation.yml
+* https://github.com/flowable/flowable-engine/tree/master/docs/public-api#open-api-specification-v3
 
 ## Converted
 
