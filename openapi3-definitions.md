@@ -9,6 +9,7 @@
 * https://ea.developer.nexmo.com/api/conversation.yml
 * https://github.com/flowable/flowable-engine/tree/master/docs/public-api#open-api-specification-v3
 * https://github.com/EITIorg/eiti/blob/EITIMS-24/docs/openapi/eiti.yaml
+* https://github.com/Nexmo/api-specification/tree/master/definitions
 
 ## Converted
 
