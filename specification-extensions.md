@@ -48,6 +48,7 @@ Please note, if you include an `x-origin` extension within your API definition A
 
 ### Valid values for format
 
+* openapi
 * swagger
 * api_blueprint
 * raml
