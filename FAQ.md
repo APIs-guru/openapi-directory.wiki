@@ -21,7 +21,7 @@ Both these APIs were added on 2017/11/14. The latter is an unofficial definition
 
 > ~~The work to convert AWS definitions to OpenAPI 2 has [been done](https://github.com/mermade/openapi-definitions/tree/master/aws) but the next stage is to validate the conversions and test things like the security requirements have been modelled as well as possible. [Help](https://github.com/APIs-guru/openapi-directory/issues/104) would be appreciated by users of the various AWS APIs.~~
 
-> AWS APIs were added to the collection on 2017/05/02. Help would still be appreciated in testing them, especially with regardes to security.
+> AWS APIs were added to the collection on 2017/05/02. Help would still be appreciated in testing them, especially with regards to security.
 
 #### How do I make my API discoverable?
 
