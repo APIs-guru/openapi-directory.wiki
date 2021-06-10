@@ -106,6 +106,10 @@ A property of the `info` object, `x-apisguru-categories` is an array of valid va
 
 Also a property of the `info` object, `x-tags` is an array of free-form keywords/tags applicable to the API.
 
+## x-issues
+
+Also a property of the `info` object, `x-issues` is an array of links to issues related to the API. In the APIs.guru collection, this property will only be present if the `x-tags` array contains the value `helpWanted`.
+
 ## x-twitter
 
 A property of the `contact` object, `x-twitter` is a string containing the API provider's Twitter account-name.
