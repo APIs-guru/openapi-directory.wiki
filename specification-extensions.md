@@ -36,7 +36,7 @@ Please note, if you include an `x-origin` extension within your API definition A
 
 In your own `x-origin` entries you may alternatively use a `contentType` property instead of a `format` property. The `version` property is then optional.
 
-You may also specify the converter and version used, and an `x-apisguru-driver` indicating which driver is to be used to update the API document (e.g. `external`, `url` or `github`).
+You may also specify the converter and version used, and an `x-apisguru-driver` indicating which driver is to be used to update the API document (e.g. `external`, `url`, `github`, `catalog`, `apisjson`, `blob`, `zip` etc).
 
 ```json
 [
