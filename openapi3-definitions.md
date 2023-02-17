@@ -1,5 +1,7 @@
 # OpenAPI 3.0 definitions
 
+This list was started before OpenAPI 3.x support was added to the directory. It is no longer maintained.
+
 ## In the wild
 
 * https://api.brex.io/docs/
