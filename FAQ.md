@@ -14,8 +14,8 @@ See this [chart](https://api.apis.guru/charts.html)
 
 #### Do you have any plan to add Facebook or some other important APIs?
 
-> Yes definitely. But in order to add API into the collection, we need to have a link to API specification in one of the popular formats (RAML, OpenAPI/Swagger, WADL, ...). If you can send me such URLs to API that you mentioned we will add it to the collection.
-The purpose of this project is to aggregate existing API specs. So, if you want to help you can write a [scraper](https://github.com/postman-open-technologies/scrape-to-oas) which converts official HTML docs into OpenAPI spec.
+> Yes definitely. But in order to add API into the collection, we need to have a link to API specification in one of the popular formats (RAML, OpenAPI/Swagger, WADL, ...). If you can send us such URLs to API that you require, we will add it to the collection.
+The purpose of this project is to aggregate existing API specs. So, if you want to help you can write a [scraper](https://github.com/postman-open-technologies/scrape-to-oas) which converts official HTML docs into an OpenAPI document.
 
 #### What about Stripe and Twitter
 
