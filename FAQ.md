@@ -15,7 +15,7 @@ The purpose of this project is to aggregate existing API specs. So, if you want 
 
 #### What about Stripe and Twitter
 
-Both these APIs were added on 2017/11/14. The latter is an unofficial definition converted from an Apigee WADL definition, and we are actively looking for maintainers for it. See [here](https://github.com/APIs-guru/unofficial_openapi_specs/tree/master/twitter.com/1.1)
+Both these APIs were added on 2017/11/14.
 
 #### What about AWS?
 
