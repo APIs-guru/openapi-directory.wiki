@@ -30,6 +30,7 @@ Please note, if you include an `x-origin` extension within your API definition A
 
 * openapi
 * swagger
+* postman
 * api_blueprint
 * raml
 * google
