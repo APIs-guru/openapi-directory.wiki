@@ -104,7 +104,7 @@ These script functions could be exposed by a REST API making APIs.guru a ‘comp
 ### Current Issues
 
 1. I do not currently have a good story for the Azure APIs which are in OpenAPI v2. There are a lot of these: the source repo contains 52,567 files at last count, occupying 415Mb. The directory structure is complex (it is hard to map the multiple subdirectory structure to a single service value) and it is difficult to tell top level API files apart from component files. As a result, they have not been updated for many months, but also nobody has noticed in all that time! Possible solution: make service an array of values, with 0..n being allowable, instead of a single string where “” is allowed.
-2. There are 83 open GitHub issues and no open PRs.
+2. There are 43 open GitHub issues and no open PRs.
 3. There is only one regular external contributor to the directory: Helen Kosova at SmartBear
 4. There are two interested parties who report bugs: Tim Perry of HTTPToolkit and Hans Juergen Rennau who is creating a JSON Schema linter.
 5. There are a number of integrations with the directory’s API, but only one Partner Level sponsor of the OpenCollective fund: ApiDeck (until recently, $100 pcm), which paid for recent website improvements.
