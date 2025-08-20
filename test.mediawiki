@@ -1,1 +1,1 @@
-{{#externalredirect: https://www.example.com}}
+#REDIRECT [[https://www.example.com]]
